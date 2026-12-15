@@ -1,5 +1,4 @@
 [README.md](https://github.com/user-attachments/files/36359829/README.md)
-# Tile Paint 3x3 (Photoshop UXP panel)
 
 Substance-Painter-style tileable painting in 2D. You get a 3x3 grid of one texture; whatever you paint
 on any tile (normally the centre) appears identically on all nine, including strokes that cross a tile edge.
@@ -8,7 +7,7 @@ on any tile (normally the centre) appears identically on all nine, including str
 1. Photoshop 24.2+ (2023) and the **UXP Developer Tool** (Creative Cloud desktop app > All apps).
 2. In Photoshop: Settings > Plugins > enable "Enable Developer Mode".
 3. UXP Developer Tool > **Add Plugin** > choose `manifest.json` from this folder > **Load**.
-4. Window > Plugins > **Aces Tile Painter V1.5**.
+4. Window > Plugins > **Aces Tile Painter V1.6**.
 
 ## Use
 1. Pick 512 / 1024 / 2048 / 4096, click **Create 3x3 document**. The document is 3x the tile size, with a locked grid overlay layer (soft blue lines on the tile borders, optional light dim over the outer tiles). Paint on "Layer 1", not on the grid layer.
